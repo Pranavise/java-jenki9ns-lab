@@ -10,13 +10,13 @@ pipeline {
         stage('Build') {
             steps {
                 echo 'Compiling Java application'
-                bat 'javac App.java AppTest.java'
+                bat 'javac App.java apptests.java'
             }
         }
         stage('Test') {
             steps {
                 echo 'Executing automated tests'
-                bat 'java -cp . AppTest'
+                bat 'java -cp . apptests'
             }
         }
         stage('Run Application') {
